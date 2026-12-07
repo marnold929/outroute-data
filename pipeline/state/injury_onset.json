@@ -59,12 +59,12 @@
   "first_seen": "2026-11-03T02:18:56Z",
   "status": "Out"
  },
+ "11589": {
+  "first_seen": "2026-12-07T21:55:27Z",
+  "status": "IR"
+ },
  "11597": {
   "first_seen": "2026-12-06T22:47:01Z",
-  "status": "Out"
- },
- "11600": {
-  "first_seen": "2026-12-07T11:28:37Z",
   "status": "Out"
  },
  "11604": {
@@ -78,10 +78,6 @@
  "11626": {
   "first_seen": "2026-12-02T21:38:10Z",
   "status": "IR"
- },
- "11637": {
-  "first_seen": "2026-12-07T11:28:37Z",
-  "status": "Out"
  },
  "11655": {
   "first_seen": "2026-10-25T19:03:44Z",
@@ -159,8 +155,8 @@
   "first_seen": "2026-12-06T22:47:01Z",
   "status": "Questionable"
  },
- "13075": {
-  "first_seen": "2026-12-07T11:28:37Z",
+ "13268": {
+  "first_seen": "2026-12-07T21:55:27Z",
   "status": "Out"
  },
  "13275": {
@@ -199,10 +195,6 @@
   "first_seen": "2026-11-05T23:36:32Z",
   "status": "IR"
  },
- "13400": {
-  "first_seen": "2026-12-07T11:28:37Z",
-  "status": "Out"
- },
  "13404": {
   "first_seen": "2026-12-04T01:05:37Z",
   "status": "Out"
@@ -215,37 +207,21 @@
   "first_seen": "2026-09-11T04:41:46Z",
   "status": "IR"
  },
- "13418": {
-  "first_seen": "2026-12-07T11:28:37Z",
-  "status": "Out"
- },
- "13423": {
-  "first_seen": "2026-12-07T11:28:37Z",
-  "status": "Out"
- },
  "13424": {
   "first_seen": "2026-11-20T07:16:52Z",
   "status": "Out"
  },
  "13429": {
   "first_seen": "2026-12-07T00:10:01Z",
-  "status": "Questionable"
+  "status": "Out"
  },
  "13435": {
   "first_seen": "2026-12-01T22:39:18Z",
   "status": "PUP"
  },
- "13491": {
-  "first_seen": "2026-12-07T11:28:37Z",
-  "status": "Out"
- },
  "13533": {
   "first_seen": "2026-12-06T22:47:01Z",
   "status": "Questionable"
- },
- "13577": {
-  "first_seen": "2026-12-07T11:28:37Z",
-  "status": "Out"
  },
  "1479": {
   "first_seen": "2026-12-06T22:47:01Z",
@@ -294,6 +270,10 @@
  "4227": {
   "first_seen": "2026-12-04T01:05:37Z",
   "status": "Out"
+ },
+ "4454": {
+  "first_seen": "2026-12-07T21:55:27Z",
+  "status": "IR"
  },
  "4881": {
   "first_seen": "2026-11-01T20:30:24Z",
@@ -415,6 +395,10 @@
   "first_seen": "2026-11-25T23:03:52Z",
   "status": "Out"
  },
+ "8122": {
+  "first_seen": "2026-12-07T21:55:27Z",
+  "status": "Out"
+ },
  "8126": {
   "first_seen": "2026-11-15T22:46:20Z",
   "status": "IR"
@@ -425,6 +409,10 @@
  },
  "8148": {
   "first_seen": "2026-12-06T22:47:01Z",
+  "status": "Questionable"
+ },
+ "8150": {
+  "first_seen": "2026-12-07T21:55:27Z",
   "status": "Questionable"
  },
  "8154": {
@@ -445,6 +433,10 @@
  },
  "8207": {
   "first_seen": "2026-11-08T20:29:04Z",
+  "status": "IR"
+ },
+ "8214": {
+  "first_seen": "2026-12-07T21:55:27Z",
   "status": "IR"
  },
  "8219": {
