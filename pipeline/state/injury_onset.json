@@ -195,6 +195,10 @@
   "first_seen": "2026-11-03T02:18:56Z",
   "status": "IR"
  },
+ "13320": {
+  "first_seen": "2026-12-17T20:34:28Z",
+  "status": "Questionable"
+ },
  "13346": {
   "first_seen": "2026-12-14T01:52:04Z",
   "status": "Questionable"
@@ -310,6 +314,10 @@
  "6677": {
   "first_seen": "2026-08-03T04:13:17Z",
   "status": "NA"
+ },
+ "6803": {
+  "first_seen": "2026-12-17T20:34:28Z",
+  "status": "Questionable"
  },
  "6904": {
   "first_seen": "2026-10-15T19:53:21Z",
