@@ -163,10 +163,6 @@
   "first_seen": "2026-12-17T12:55:02Z",
   "status": "Questionable"
  },
- "13150": {
-  "first_seen": "2026-12-16T03:44:29Z",
-  "status": "Out"
- },
  "13286": {
   "first_seen": "2026-12-04T01:05:37Z",
   "status": "IR"
@@ -217,6 +213,10 @@
  },
  "2197": {
   "first_seen": "2026-12-18T01:29:01Z",
+  "status": "Out"
+ },
+ "2216": {
+  "first_seen": "2026-12-18T05:24:21Z",
   "status": "Out"
  },
  "2505": {
@@ -274,6 +274,10 @@
  "5859": {
   "first_seen": "2026-11-15T21:02:59Z",
   "status": "IR"
+ },
+ "5872": {
+  "first_seen": "2026-12-18T05:24:21Z",
+  "status": "Questionable"
  },
  "5892": {
   "first_seen": "2026-12-09T20:46:12Z",
