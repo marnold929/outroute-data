@@ -1,4 +1,8 @@
 {
+ "10218": {
+  "first_seen": "2026-12-22T02:09:22Z",
+  "status": "Questionable"
+ },
  "10222": {
   "first_seen": "2026-09-20T17:27:42Z",
   "status": "IR"
@@ -23,10 +27,6 @@
   "first_seen": "2026-11-22T21:53:45Z",
   "status": "IR"
  },
- "11292": {
-  "first_seen": "2026-12-14T01:52:04Z",
-  "status": "Questionable"
- },
  "11559": {
   "first_seen": "2026-12-04T23:16:01Z",
   "status": "IR"
@@ -50,6 +50,10 @@
  "11584": {
   "first_seen": "2026-12-16T15:24:27Z",
   "status": "Out"
+ },
+ "11595": {
+  "first_seen": "2026-12-22T02:09:22Z",
+  "status": "IR"
  },
  "11610": {
   "first_seen": "2026-11-29T22:40:42Z",
@@ -191,8 +195,16 @@
   "first_seen": "2026-11-05T23:36:32Z",
   "status": "IR"
  },
+ "13349": {
+  "first_seen": "2026-12-22T02:09:22Z",
+  "status": "Questionable"
+ },
  "13403": {
   "first_seen": "2026-12-20T20:05:41Z",
+  "status": "Out"
+ },
+ "13404": {
+  "first_seen": "2026-12-22T02:09:22Z",
   "status": "Out"
  },
  "13415": {
@@ -206,6 +218,10 @@
  "13833": {
   "first_seen": "2026-12-20T20:05:41Z",
   "status": "Out"
+ },
+ "13968": {
+  "first_seen": "2026-12-22T02:09:22Z",
+  "status": "IR"
  },
  "1737": {
   "first_seen": "2026-12-20T00:54:03Z",
@@ -255,6 +271,10 @@
   "first_seen": "2026-11-02T06:04:19Z",
   "status": "IR"
  },
+ "4227": {
+  "first_seen": "2026-12-22T02:09:22Z",
+  "status": "Out"
+ },
  "4351": {
   "first_seen": "2026-12-20T20:05:41Z",
   "status": "Out"
@@ -273,7 +293,7 @@
  },
  "4972": {
   "first_seen": "2026-12-21T05:41:35Z",
-  "status": "Questionable"
+  "status": "Out"
  },
  "5022": {
   "first_seen": "2026-11-26T22:57:57Z",
@@ -411,6 +431,10 @@
   "first_seen": "2026-11-15T22:46:20Z",
   "status": "IR"
  },
+ "8135": {
+  "first_seen": "2026-12-22T02:09:22Z",
+  "status": "Doubtful"
+ },
  "8142": {
   "first_seen": "2026-09-21T04:57:07Z",
   "status": "IR"
@@ -471,8 +495,8 @@
   "first_seen": "2026-11-09T01:42:48Z",
   "status": "IR"
  },
- "9501": {
-  "first_seen": "2026-12-18T01:29:01Z",
+ "9502": {
+  "first_seen": "2026-12-22T02:09:22Z",
   "status": "Questionable"
  },
  "9504": {
