@@ -287,10 +287,6 @@
   "first_seen": "2026-12-23T00:29:37Z",
   "status": "IR"
  },
- "6271": {
-  "first_seen": "2026-12-23T22:52:14Z",
-  "status": "Questionable"
- },
  "6588": {
   "first_seen": "2026-12-23T02:15:29Z",
   "status": "IR"
@@ -377,7 +373,7 @@
  },
  "8135": {
   "first_seen": "2026-12-22T02:09:22Z",
-  "status": "Doubtful"
+  "status": "Out"
  },
  "8142": {
   "first_seen": "2026-09-21T04:57:07Z",
