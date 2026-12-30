@@ -35,6 +35,10 @@
   "first_seen": "2026-11-22T21:53:45Z",
   "status": "IR"
  },
+ "11292": {
+  "first_seen": "2026-12-30T23:34:22Z",
+  "status": "Questionable"
+ },
  "11559": {
   "first_seen": "2026-12-04T23:16:01Z",
   "status": "IR"
@@ -49,6 +53,10 @@
  },
  "11577": {
   "first_seen": "2026-12-20T05:01:23Z",
+  "status": "Questionable"
+ },
+ "11579": {
+  "first_seen": "2026-12-30T23:34:22Z",
   "status": "Questionable"
  },
  "11584": {
@@ -74,6 +82,10 @@
  "11651": {
   "first_seen": "2026-12-23T02:15:29Z",
   "status": "PUP"
+ },
+ "11729": {
+  "first_seen": "2026-12-30T23:34:22Z",
+  "status": "Questionable"
  },
  "12048": {
   "first_seen": "2026-11-15T22:46:20Z",
@@ -181,7 +193,7 @@
  },
  "13533": {
   "first_seen": "2026-12-29T12:34:02Z",
-  "status": "Doubtful"
+  "status": "Questionable"
  },
  "13726": {
   "first_seen": "2026-12-24T00:22:36Z",
@@ -315,6 +327,10 @@
   "first_seen": "2026-10-15T19:53:21Z",
   "status": "IR"
  },
+ "6931": {
+  "first_seen": "2026-12-30T23:34:22Z",
+  "status": "Questionable"
+ },
  "7083": {
   "first_seen": "2026-11-11T22:42:07Z",
   "status": "IR"
@@ -326,6 +342,10 @@
  "7204": {
   "first_seen": "2026-12-22T11:37:46Z",
   "status": "IR"
+ },
+ "7525": {
+  "first_seen": "2026-12-30T23:34:22Z",
+  "status": "Questionable"
  },
  "7553": {
   "first_seen": "2026-12-30T22:05:52Z",
@@ -367,6 +387,10 @@
   "first_seen": "2026-11-15T22:46:20Z",
   "status": "IR"
  },
+ "8130": {
+  "first_seen": "2026-12-30T23:34:22Z",
+  "status": "Questionable"
+ },
  "8135": {
   "first_seen": "2026-12-29T12:34:02Z",
   "status": "Questionable"
@@ -382,10 +406,6 @@
  "8188": {
   "first_seen": "2026-10-05T00:53:52Z",
   "status": "IR"
- },
- "8205": {
-  "first_seen": "2026-12-18T01:29:01Z",
-  "status": "Questionable"
  },
  "8207": {
   "first_seen": "2026-12-30T22:05:52Z",
@@ -413,10 +433,6 @@
  },
  "8861": {
   "first_seen": "2026-12-24T00:22:36Z",
-  "status": "Questionable"
- },
- "9221": {
-  "first_seen": "2026-12-29T12:34:02Z",
   "status": "Questionable"
  },
  "9226": {
