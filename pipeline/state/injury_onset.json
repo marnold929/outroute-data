@@ -43,6 +43,10 @@
   "first_seen": "2026-12-31T06:23:17Z",
   "status": "Questionable"
  },
+ "11557": {
+  "first_seen": "2026-12-31T16:25:24Z",
+  "status": "IR"
+ },
  "11559": {
   "first_seen": "2026-12-04T23:16:01Z",
   "status": "IR"
@@ -314,6 +318,10 @@
  "6798": {
   "first_seen": "2026-12-20T21:30:40Z",
   "status": "Questionable"
+ },
+ "6803": {
+  "first_seen": "2026-12-31T16:25:24Z",
+  "status": "Out"
  },
  "6865": {
   "first_seen": "2026-12-29T02:58:00Z",
